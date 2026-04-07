@@ -151,7 +151,7 @@ export default function ProfilePage() {
         </div>
 
         {/* Stats */}
-        <div className="grid grid-cols-4 gap-2">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
           {[
             { label: "총 배틀", value: user.total_battles, color: "" },
             { label: "승", value: user.win_count, color: "text-blue-400" },
@@ -182,7 +182,7 @@ export default function ProfilePage() {
             <h2 className="text-xs font-bold text-white/40 uppercase tracking-widest mb-3">
               배지 {badges.filter(b => b.is_unlocked).length}/{badges.length}
             </h2>
-            <div className="grid grid-cols-5 gap-2">
+            <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
               {badges.map((badge) => (
                 <div
                   key={badge.badge_key}

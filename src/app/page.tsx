@@ -93,6 +93,7 @@ export default function HomePage() {
             width={420}
             height={168}
             className="object-contain mb-6 drop-shadow-[0_0_60px_rgba(14,165,233,0.2)]"
+            style={{ width: "100%", maxWidth: "420px", height: "auto" }}
             priority
           />
 

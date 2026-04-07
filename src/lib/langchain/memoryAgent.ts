@@ -1,10 +1,10 @@
-import { ChatGroq } from "@langchain/groq";
+import { ChatOpenAI } from "@langchain/openai";
 import { ChatPromptTemplate } from "@langchain/core/prompts";
 
-const model = new ChatGroq({
-  model: "llama-3.3-70b-versatile",
+const model = new ChatOpenAI({
+  model: "gpt-4o",
   maxTokens: 500,
-  apiKey: process.env.GROQ_API_KEY,
+  apiKey: process.env.OPENAI_API_KEY,
   maxRetries: 0,
 });
 

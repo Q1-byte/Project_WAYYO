@@ -293,7 +293,7 @@ export default function BattleSetupPage() {
                     }`}
                   >
                     {/* 캐릭터 이미지 */}
-                    <div className="relative w-56 h-56 flex-shrink-0 rounded-l-2xl overflow-hidden bg-white/[0.04]">
+                    <div className="relative w-20 h-20 sm:w-36 sm:h-36 lg:w-56 lg:h-56 flex-shrink-0 rounded-l-2xl overflow-hidden bg-white/[0.04]">
                       <Image
                         src={`/characters/${char.id}.png`}
                         alt={char.name}

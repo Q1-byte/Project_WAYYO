@@ -227,7 +227,7 @@ export default function BattlePlayPage() {
       : "차가운 AI";
 
   return (
-    <div className="min-h-screen bg-[#08080f] flex flex-col">
+    <div className="h-dvh bg-[#08080f] flex flex-col overflow-hidden">
 
       {/* 폭주 모드 화면 글로우 오버레이 */}
       {isRageMode && (

@@ -14,9 +14,10 @@
     "@langchain/core": "^1.1.30",
     "@langchain/google-genai": "^2.1.24",
     "@langchain/groq": "^1.1.4",
+    "@langchain/openai": "^1.4.2",
     "langchain": "^1.2.29",
     "mysql2": "^3.18.2",
-    "next": "16.1.6",
+    "next": "^15.5.14",
     "next-auth": "^4.24.13",
     "react": "19.2.3",
     "react-dom": "19.2.3"
@@ -27,7 +28,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.1.6",
+    "eslint-config-next": "^15.5.14",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

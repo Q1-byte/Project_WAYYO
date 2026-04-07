@@ -141,7 +141,7 @@ export default function LeaderboardPage() {
                 </div>
 
                 {/* 스탯 */}
-                <div className="grid grid-cols-4 gap-2">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                   {[
                     { label: "총 배틀", value: me.total_battles, color: "" },
                     { label: "승", value: me.win_count, color: "text-sky-400" },
@@ -211,7 +211,7 @@ export default function LeaderboardPage() {
                     {entry.username?.[0]?.toUpperCase()}
                   </div>
                 )}
-                <div className="min-w-0 w-28 shrink-0">
+                <div className="min-w-0 w-20 sm:w-28 shrink-0">
                   <div className="font-semibold text-white text-sm truncate">{entry.username}</div>
                   <div className="flex items-center gap-1.5 mt-0.5">
                     <span className={`text-[9px] font-semibold px-1.5 py-0.5 rounded border ${(TIER_STYLE[entry.rank_tier] ?? TIER_STYLE.Bronze).cls}`}>
@@ -220,7 +220,7 @@ export default function LeaderboardPage() {
                     <span className="text-xs text-white/30">{entry.win_count}승 {entry.loss_count}패</span>
                   </div>
                 </div>
-                <div className="flex-1 flex items-center gap-1 px-2">
+                <div className="hidden sm:flex flex-1 items-center gap-1 px-2">
                   {entry.badge_icons && entry.badge_icons.split(",").slice(0, 6).map((icon, j) => (
                     <img key={j} src={icon} alt="" className="w-8 h-8 object-contain" />
                   ))}
